@@ -1,0 +1,8 @@
+{
+  "arrays": [
+    {
+      "name": "Two Sum",
+      "file": "problem-solving/arrays/two-sum.ts"
+    }
+  ]
+}
